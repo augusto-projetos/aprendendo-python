@@ -1,29 +1,39 @@
-# Aprendendo Python - Santander Academy
+# 🐍 Aprendendo Python — Santander Academy
 
-Repositório com meus estudos, exercícios, anotações e mini-projetos de **Python** do curso da **Santander Academy**.
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Em%20andamento-brightgreen)]()
 
-## Objetivo
-Praticar os fundamentos da linguagem e manter um histórico organizado da evolução durante o curso.
+Repositório com meus estudos, exercícios, anotações e scripts de **Python** acompanhando o curso da **Santander Academy**. A ideia aqui é consolidar a base da linguagem e registrar minha evolução de forma transparente.
 
-## Estrutura prevista
-- `basico/` - variáveis, tipos de dados, operadores e entrada/saída
-- `controle-fluxo/` - condicionais (`if`/`elif`/`else`) e laços (`for`/`while`)
-- `estruturas-dados/` - listas, tuplas, dicionários e conjuntos
-- `funcoes-modulos/` - funções, escopo e reutilização de código
-- `projetos/` - desafios e mini-projetos práticos
+## 🎯 O que você vai encontrar
+- Prática de sintaxe, lógica e estruturas nativas do Python.
+- Exercícios curtos e testes de conceitos (como manipulação de coleções e arquivos).
+- Histórico real de aprendizado (inclusive refatorações e reorganização de pastas).
 
-## Como executar os scripts
-1. Confira se o Python 3 está instalado:
+## ▶️ Como executar
+
+1. Verifique se o Python 3 está instalado:
+   ```bash
    python3 --version
-2. Execute o arquivo desejado no terminal:
-   python3 caminho/para/arquivo.py
+   ```
+2. Clone o repositório e entre na pasta:
+   ```bash
+   git clone https://github.com/augusto-projetos/aprendendo-python.git
+   cd aprendendo-python
+   ```
+3. Execute um script:
+   ```bash
+   python3 ola_mundo.py
+   ```
 
-## Progresso
-- [ ] Fundamentos e sintaxe
-- [ ] Estruturas de dados
-- [ ] Funções e modularização
-- [ ] Projetos práticos / conclusão do curso
+## 📌 Progresso do curso
+- [x] Primeiros passos e sintaxe básica
+- [x] Estruturas de controle e repetição
+- [x] Estruturas de dados (listas, tuplas, dicionários, conjuntos)
+- [x] Funções, módulos e I/O avançado
+- [ ] Projetos práticos *(em andamento)*
 
-## Autor
-*Luiz Augusto Leite Freitas*
-Estudos em Python - Santander Academy
+## 👤 Autor
+**Luiz Augusto Leite Freitas** (`augusto-projetos`)  
+Estudos em Python — Santander Academy
