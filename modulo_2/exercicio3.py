@@ -1,3 +1,4 @@
+# Issue 11
 nome_cliente = input('Nome do Cliente: ')
 nome_produto = input('Nome do Produto: ')
 preco_original = float(input('Preço original do produto: R$'))

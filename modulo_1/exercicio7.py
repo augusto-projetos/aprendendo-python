@@ -1,3 +1,4 @@
+# Issue 7
 cotacao_dolar = float(input('Quanto está a Cotação do Dólar para o Real: '))
 valor_reais = float(input('Digite um valor em Reais para transformar em Dólares: R$'))
 valor_dolares = float(input('Digite um valor em Dólares para transformar em Reais: $'))

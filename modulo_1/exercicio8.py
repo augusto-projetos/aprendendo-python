@@ -1,3 +1,4 @@
+# Issue 8
 nomeProduto = input('Nome do Produto: ')
 custoFabricacao = float(input('Preço de Fabricação: R$'))
 taxaImposto = float(input('Porcentagem da Taxa de Imposto: '))

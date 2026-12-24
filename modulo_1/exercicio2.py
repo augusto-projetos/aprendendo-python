@@ -1,3 +1,4 @@
+# Issue 2
 nomeDisciplina = "Matemática"
 descricaoDisciplina = "Capeta"
 frequenciaMinima = 75

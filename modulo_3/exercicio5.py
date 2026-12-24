@@ -1,3 +1,4 @@
+# Issue 16
 nome_funcionario = input('Nome do Funcionário: ')
 meta = int(input('Qual é a meta de quantidade de vendas desse funcionário: '))
 vendas_realidas = int(input('Quantas vendas esse funcionário fez: '))

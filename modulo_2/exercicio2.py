@@ -1,3 +1,4 @@
+# Issue 10
 base = float(input('Informe o valor da Base do Triângulo (em metros): '))
 altura = float(input('Informe o valor da Altura do Triângulo (em metros): '))
 

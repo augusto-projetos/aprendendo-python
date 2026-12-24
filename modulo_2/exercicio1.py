@@ -1,3 +1,4 @@
+# Issue 9
 nome_aluno = input('Nome do Aluno: ')
 nota_mat = float(input('Nota em Matemática: '))
 nota_por = float(input('Nota em Português: '))

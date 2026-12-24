@@ -1,3 +1,4 @@
+# Issue 6
 nomeCliente = input('Digite seu nome: ')
 
 # Preço do cardápio

@@ -1,3 +1,4 @@
+# Issue 4
 nomeLoja = input('Digite o nome da loja: ')
 vendasJaneiro = float(input('Digite total de vendas que foram feitos em Janeiro: '))
 vendasFevereiro = float(input('Digite total de vendas que foram feitos em Fevereiro: '))

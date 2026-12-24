@@ -1,3 +1,4 @@
+# Issue 13
 nome_pessoa1 = input('Nome da Primeira Pessoa: ')
 ano_nascimento1 = int(input('Ano de Nascimento da Primeira Pessoa: '))
 nome_pessoa2 = input('Nome da Segunda Pessoa: ')

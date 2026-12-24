@@ -1,3 +1,4 @@
+# Issue 3
 horas = int(input('Digite quaisquer horas: '))
 minutos = int(input('Digite quaisquer minutos: '))
 segundos = int(input('Digite quaisquer segundos: '))

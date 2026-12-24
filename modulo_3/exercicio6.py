@@ -1,3 +1,4 @@
+# Issue 17
 print('Você receberá duas perguntas, na primeira, você deve escrever exatamente "Maria"'
       '\nNa segunda, você deve digitar exatamente "5000"'
       '\nCaso algumas das condições não sejam atendidas, o programa vai falhar.\n')
